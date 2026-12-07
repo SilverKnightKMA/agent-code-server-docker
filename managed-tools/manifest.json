@@ -17,12 +17,12 @@
         {
           "name": "eslint",
           "pkg": "eslint",
-          "version": "10.13.0"
+          "version": "10.16.0"
         },
         {
           "name": "prettier",
           "pkg": "prettier",
-          "version": "3.9.10"
+          "version": "3.10.2"
         },
         {
           "name": "typescript",
@@ -32,7 +32,7 @@
         {
           "name": "typescript-language-server",
           "pkg": "typescript-language-server",
-          "version": "6.0.2"
+          "version": "6.1.0"
         },
         {
           "name": "yaml-language-server",
@@ -47,40 +47,40 @@
         {
           "name": "omp",
           "pkg": "@oh-my-pi/pi-coding-agent",
-          "version": "18.12.6"
+          "version": "19.4.8"
         },
         {
           "name": "pi",
           "pkg": "@earendil-works/pi-coding-agent",
-          "version": "1.4.0"
+          "version": "1.8.0"
         },
         {
           "name": "opencode",
           "pkg": "opencode-ai",
-          "version": "1.19.4",
+          "version": "1.19.6",
           "needsPostinstall": true
         },
         {
           "name": "claude",
           "pkg": "@anthropic-ai/claude-code",
-          "version": "2.1.310",
+          "version": "2.1.337",
           "needsPostinstall": true
         },
         {
           "name": "codex",
           "pkg": "@openai/codex",
-          "version": "0.164.0"
+          "version": "0.174.0"
         },
         {
           "name": "droid",
           "pkg": "droid",
-          "version": "0.249.0",
+          "version": "1.28.0",
           "needsPostinstall": true
         },
         {
           "name": "copilot",
           "pkg": "@github/copilot",
-          "version": "1.0.103"
+          "version": "1.0.121"
         }
       ]
     },
@@ -93,7 +93,7 @@
       "tools": [
         {
           "name": "paseo-skills",
-          "version": "v0.13.1",
+          "version": "v0.20.0",
           "source": "https://github.com/getpaseo/paseo.git",
           "repo": "getpaseo/paseo",
           "agentDirs": [
@@ -174,7 +174,7 @@
         {
           "name": "shfmt",
           "pkg": "mvdan.cc/sh/v3/cmd/shfmt",
-          "version": "v3.14.1"
+          "version": "v3.15.0"
         }
       ]
     },
@@ -190,7 +190,7 @@
       "tools": [
         {
           "name": "gh",
-          "version": "2.103.2",
+          "version": "2.106.1",
           "repo": "cli/cli",
           "os": "linux",
           "arch": "amd64",
@@ -212,7 +212,7 @@
       "tools": [
         {
           "name": "yq",
-          "version": "4.54.1",
+          "version": "4.54.3",
           "repo": "mikefarah/yq",
           "assetPattern": "yq_linux_amd64",
           "checksumAsset": "checksums",
@@ -224,7 +224,7 @@
         },
         {
           "name": "ripgrep",
-          "version": "15.2.0",
+          "version": "16.0.0",
           "repo": "BurntSushi/ripgrep",
           "assetPattern": "ripgrep-{version}-x86_64-unknown-linux-musl.tar.gz",
           "checksumAsset": "ripgrep-{version}-x86_64-unknown-linux-musl.tar.gz.sha256",
@@ -261,7 +261,7 @@
         },
         {
           "name": "bun",
-          "version": "1.4.4",
+          "version": "1.4.5",
           "repo": "oven-sh/bun",
           "assetPattern": "bun-linux-x64.zip",
           "releaseTag": "bun-v{version}",
@@ -284,13 +284,13 @@
       "tools": [
         {
           "name": "rustc",
-          "version": "1.99.1",
+          "version": "1.100.1",
           "channel": "stable",
           "profile": "default"
         },
         {
           "name": "cargo",
-          "version": "1.99.1",
+          "version": "1.100.1",
           "channel": "stable",
           "profile": "default"
         }

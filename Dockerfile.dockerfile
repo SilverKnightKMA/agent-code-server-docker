@@ -46,10 +46,10 @@ RUN curl -fsSL "https://github.com/coder/code-server/releases/download/v${CODE_S
     -o /tmp/code-server.deb
 
 # ── Stage: Docker-in-Docker ────────────────────────────────────────
-FROM docker:29.8.1-dind@sha256:3f3c01aaaebf7cce837356b688b7c059a4749f10bd7660dec7c58fc454a283f0 AS docker-dind
+FROM docker:29.10.0-dind@sha256:4bbc7223f81db790097c6dea42fb93e05b8fead4f0431fbe6ccaba6e8473201c AS docker-dind
 
 # ── Stage: Paseo relay binary ───────────────────────────────────────
-FROM alpine:3.24 AS paseo-relay-builder
+FROM alpine:3.25 AS paseo-relay-builder
 ARG PASEO_RELAY_VERSION=0.5.0
 ARG TARGETARCH=amd64
 RUN mkdir /relay \

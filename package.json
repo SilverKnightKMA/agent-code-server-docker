@@ -33,11 +33,11 @@
   },
   "dependencies": {
     "bash-language-server": "5.8.1",
-    "eslint": "10.13.0",
-    "prettier": "3.9.10",
+    "eslint": "10.17.0",
+    "prettier": "3.10.3",
     "pyright": "1.1.414",
-    "typescript": "7.0.2",
-    "typescript-language-server": "6.0.2",
+    "typescript": "7.1.2",
+    "typescript-language-server": "6.1.0",
     "yaml-language-server": "1.24.0"
   },
   "overrides": {
